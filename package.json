@@ -1,5 +1,5 @@
 {
-  "name": "honeybadger-mcp",
+  "name": "@iflow-mcp/honeybadger-mcp",
   "version": "0.2.1",
   "description": "Model Context Protocol server for Honeybadger integration",
   "main": "dist/index.js",
